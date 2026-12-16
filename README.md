@@ -40,3 +40,6 @@ Précisez, par exemple, ce que vous avez :
 - Corrigé.
 
 L'objectif est de permettre à la personne qui travaille après vous de comprendre rapidement ce qui a été fait précédemment et de suivre facilement l'évolution du projet.
+
+
+CE REAMDE VA ÊTRE CACHER APRES
