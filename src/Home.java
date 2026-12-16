@@ -4,7 +4,7 @@
 
 public class Home {
   public Home() {
-    System.out.println("Entry point");
+    System.out.println("Main class");
   }
 
   public static void main(String[] args) {
