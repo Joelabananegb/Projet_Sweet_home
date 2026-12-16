@@ -18,7 +18,7 @@ Pensez à configurer votre clé SSH au préalable. Cela vous évitera de devoir 
 
 Je vous recommande de créer des branches pour travailler sur vos différentes tâches.
 
-L'objectif est de pouvoir développer et tester vos modifications sans impacter la branche principale (main), qui doit toujours contenir une version fonctionnelle du projet.
+L'objectif est de pouvoir développer et tester vos modifications sans impacter la branche principale (master), qui doit toujours contenir une version fonctionnelle du projet.
 
 Cela permet notamment :
 
