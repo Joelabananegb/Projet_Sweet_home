@@ -7,8 +7,7 @@ Afin de faciliter le travail en équipe, de mieux organiser le code et d'éviter
 
 Je vous conseille d'utiliser le lien SSH suivant pour cloner le dépôt :
 
-```
-``` bash
+```bash
 git@github.com:Joelabananegb/Projet_Sweet_home.git
 ```
 
@@ -35,9 +34,9 @@ Attention toutefois à ne pas créer un trop grand nombre de branches inutilemen
 
 Précisez, par exemple, ce que vous avez :
 
-- Ajouté ;
-- Supprimé ;
-- Modifié ;
+- Ajouté
+- Supprimé
+- Modifié
 - Corrigé.
 
 L'objectif est de permettre à la personne qui travaille après vous de comprendre rapidement ce qui a été fait précédemment et de suivre facilement l'évolution du projet.
